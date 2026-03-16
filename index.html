@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ClubSuite</title>
+
+  <!-- PWA basics -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0b5cff"/>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1 id="club-title">ClubSuite</h1>
+    <nav class="tabs">
+      <a data-link href="#/" class="active">Dashboard</a>
+      <a data-link href="#/members">Mitglieder</a>
+      <a data-link href="#/events">Abende</a>
+      <a data-link href="#/finances">Finanzen</a>
+      <a data-link href="#/polls">Umfragen</a>
+      <a data-link href="#/gallery">Archiv</a>
+      <a data-link href="#/settings">Einstellungen</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="app-footer">
+    <small>© Dein Club – PWA Template</small>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
